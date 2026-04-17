@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Личный сайт-портфолио: работы, информация обо мне и контакты." />
+    <title>Портфолио — Ваше Имя</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#works">Перейти к содержимому</a>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="На главную">
+          <span class="brand-mark" aria-hidden="true">◆</span>
+          <span class="brand-text">Ваше Имя</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-controls="site-nav"
+          aria-expanded="false"
+        >
+          <span class="nav-toggle-icon" aria-hidden="true"></span>
+          <span class="sr-only">Открыть меню</span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Главное меню">
+          <a class="nav-link" href="#menu">Меню</a>
+          <a class="nav-link" href="#works">Мои работы</a>
+          <a class="nav-link" href="#about">О себе</a>
+          <a class="nav-link" href="#contact">Связь со мной</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="menu">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Личный сайт‑портфолио</p>
+            <h1 class="hero-title">
+              Привет! Я <span class="accent">Ваше Имя</span>.
+              <br />
+              Делаю сайты на HTML/CSS.
+            </h1>
+            <p class="hero-lead">
+              Здесь вы найдёте мои работы, кратко обо мне и способы связаться.
+              Сайт адаптивный и аккуратно выглядит на телефоне и компьютере.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#works">Смотреть работы</a>
+              <a class="btn btn-ghost" href="#contact">Связаться</a>
+            </div>
+
+            <ul class="chips" aria-label="Навыки">
+              <li class="chip">HTML</li>
+              <li class="chip">CSS</li>
+              <li class="chip">Адаптив</li>
+              <li class="chip">UX</li>
+            </ul>
+          </div>
+
+          <div class="hero-card" aria-label="Карточка профиля">
+            <div class="avatar" aria-hidden="true">ВИ</div>
+            <div class="hero-card-body">
+              <p class="hero-card-name">Ваше Имя</p>
+              <p class="hero-card-role">Верстальщик / Веб‑разработчик</p>
+              <dl class="hero-stats">
+                <div class="stat">
+                  <dt>Проекты</dt>
+                  <dd>6+</dd>
+                </div>
+                <div class="stat">
+                  <dt>Технологии</dt>
+                  <dd>HTML/CSS</dd>
+                </div>
+                <div class="stat">
+                  <dt>Готовность</dt>
+                  <dd>К практике</dd>
+                </div>
+              </dl>
+              <div class="hero-card-links">
+                <a class="mini-link" href="#contact">Контакты</a>
+                <a class="mini-link" href="#works">Работы</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="works">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Мои работы</h2>
+            <p class="section-subtitle">
+              Примеры учебных проектов. Замените ссылки и описания на свои.
+            </p>
+          </div>
+
+          <div class="grid works-grid">
+            <article class="card work-card">
+              <div class="work-thumb" role="img" aria-label="Превью проекта 1"></div>
+              <div class="card-body">
+                <h3 class="card-title">Лендинг «Кофейня»</h3>
+                <p class="card-text">
+                  Адаптивный лендинг с секциями, кнопками и аккуратной типографикой.
+                </p>
+                <div class="card-meta">
+                  <span class="tag">HTML</span>
+                  <span class="tag">CSS</span>
+                  <span class="tag">Flex</span>
+                </div>
+              </div>
+              <div class="card-actions">
+                <a class="btn btn-small btn-ghost" href="#" aria-disabled="true">Демо</a>
+                <a class="btn btn-small btn-primary" href="#" aria-disabled="true">Код</a>
+              </div>
+            </article>
+
+            <article class="card work-card">
+              <div class="work-thumb" role="img" aria-label="Превью проекта 2"></div>
+              <div class="card-body">
+                <h3 class="card-title">Сайт «Туризм»</h3>
+                <p class="card-text">
+                  Сетка карточек, блок с преимуществами и форма обратной связи.
+                </p>
+                <div class="card-meta">
+                  <span class="tag">Grid</span>
+                  <span class="tag">Адаптив</span>
+                  <span class="tag">UI</span>
+                </div>
+              </div>
+              <div class="card-actions">
+                <a class="btn btn-small btn-ghost" href="#" aria-disabled="true">Демо</a>
+                <a class="btn btn-small btn-primary" href="#" aria-disabled="true">Код</a>
+              </div>
+            </article>
+
+            <article class="card work-card">
+              <div class="work-thumb" role="img" aria-label="Превью проекта 3"></div>
+              <div class="card-body">
+                <h3 class="card-title">Портфолио «One‑page»</h3>
+                <p class="card-text">
+                  Одностраничник с навигацией по якорям и плавной прокруткой.
+                </p>
+                <div class="card-meta">
+                  <span class="tag">One‑page</span>
+                  <span class="tag">CSS</span>
+                  <span class="tag">Дизайн</span>
+                </div>
+              </div>
+              <div class="card-actions">
+                <a class="btn btn-small btn-ghost" href="#" aria-disabled="true">Демо</a>
+                <a class="btn btn-small btn-primary" href="#" aria-disabled="true">Код</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="about">
+        <div class="container about-grid">
+          <div>
+            <h2 class="section-title">О себе</h2>
+            <p class="section-subtitle">
+              Несколько фактов — подставьте свои данные и достижения.
+            </p>
+
+            <div class="prose">
+              <p>
+                Я изучаю веб‑разработку и собираю портфолио из учебных и
+                практических проектов. Мне нравится делать чистую, понятную и
+                адаптивную верстку.
+              </p>
+              <p>
+                Цель — уверенно верстать макеты (Figma) и развиваться дальше в
+                сторону JavaScript и современных фреймворков.
+              </p>
+            </div>
+
+            <ul class="bullets">
+              <li><strong>Образование:</strong> ваш колледж/университет</li>
+              <li><strong>Город:</strong> ваш город</li>
+              <li><strong>Интересы:</strong> дизайн, UI/UX, типографика</li>
+            </ul>
+          </div>
+
+          <div class="card about-card">
+            <div class="card-body">
+              <h3 class="card-title">Навыки</h3>
+              <div class="skill">
+                <div class="skill-top">
+                  <span>HTML</span>
+                  <span class="muted">80%</span>
+                </div>
+                <div class="bar"><span style="width: 80%"></span></div>
+              </div>
+              <div class="skill">
+                <div class="skill-top">
+                  <span>CSS</span>
+                  <span class="muted">75%</span>
+                </div>
+                <div class="bar"><span style="width: 75%"></span></div>
+              </div>
+              <div class="skill">
+                <div class="skill-top">
+                  <span>Адаптивная верстка</span>
+                  <span class="muted">70%</span>
+                </div>
+                <div class="bar"><span style="width: 70%"></span></div>
+              </div>
+              <div class="note">
+                Хотите добавить фото? Поместите файл в папку проекта и замените
+                блок аватара на `<img />`.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container contact-grid">
+          <div>
+            <h2 class="section-title">Связь со мной</h2>
+            <p class="section-subtitle">
+              Напишите сообщение — форма откроет ваш почтовый клиент (mailto).
+            </p>
+
+            <div class="contact-cards">
+              <a class="card contact-card" href="mailto:your.email@example.com">
+                <div class="card-body">
+                  <p class="card-title">Email</p>
+                  <p class="card-text">your.email@example.com</p>
+                </div>
+              </a>
+              <a class="card contact-card" href="#" aria-disabled="true">
+                <div class="card-body">
+                  <p class="card-title">Telegram</p>
+                  <p class="card-text">@username</p>
+                </div>
+              </a>
+              <a class="card contact-card" href="#" aria-disabled="true">
+                <div class="card-body">
+                  <p class="card-title">VK</p>
+                  <p class="card-text">vk.com/username</p>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <form class="card form-card" id="contact-form">
+            <div class="card-body">
+              <label class="field">
+                <span class="field-label">Ваше имя</span>
+                <input class="input" name="name" type="text" placeholder="Иван" required />
+              </label>
+
+              <label class="field">
+                <span class="field-label">Email</span>
+                <input
+                  class="input"
+                  name="email"
+                  type="email"
+                  placeholder="ivan@example.com"
+                  required
+                />
+              </label>
+
+              <label class="field">
+                <span class="field-label">Сообщение</span>
+                <textarea
+                  class="input textarea"
+                  name="message"
+                  rows="5"
+                  placeholder="Здравствуйте! Мне нужен сайт…"
+                  required
+                ></textarea>
+              </label>
+
+              <div class="form-actions">
+                <button class="btn btn-primary" type="submit">Отправить</button>
+                <p class="muted small">
+                  Нажимая «Отправить», вы откроете письмо в почтовом клиенте.
+                </p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="muted">© <span id="year"></span> Ваше Имя. Все права защищены.</p>
+        <a class="to-top" href="#top">Наверх ↑</a>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
